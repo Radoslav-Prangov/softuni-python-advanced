@@ -7,6 +7,7 @@ Solutions to exercises, practice problems, and homework from the **Python Advanc
 Each lecture is organized in its own folder so solutions stay clean and easy to browse:
 
 * `01_data_structures_stacks_queues_tuples_and_sets/` – Lecture 2 exercises
+* `02_multidimensional_lists/` - Lecture 3 exercises
 * *(More topics will be added as the course progresses)*
 
 ## Workflow & Tools
