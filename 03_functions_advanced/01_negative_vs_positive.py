@@ -1,16 +1,17 @@
 def neg_pos_result(*args):
     neg_sum = 0
     pos_sum = 0
-    for n in args[0]:
+    for n in args:
         if n < 0:
             neg_sum += n
         else:
             pos_sum += n
-    stronger_list = ["positives" if pos_sum > abs(neg_sum) else "negatives",
-                     "positives" if pos_sum < abs(neg_sum)  else "negatives"]
-    return f"{neg_sum}\n{pos_sum}\nThe {stronger_list[0]} are stronger than the {stronger_list[1]}"
+    strong, week = (("positives", "negatives")
+                    if pos_sum > abs(neg_sum) else
+                    ("negatives", "positives"))
+    return f"{neg_sum}\n{pos_sum}\nThe {strong} are stronger than the {week}"
 
 
-numbers = list(int(num) for num in input().split())
+numbers = [int(num) for num in input().split()]
 
-print(neg_pos_result(numbers))
+print(neg_pos_result(*numbers))
